@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<h1>Perform CRUD Operations </h1>
+	<form action="./AddStudent" method="post">
+		<h3>ADD</h3>
+		<label>Name :</label>
+		<input type= "text" name="txtName">
+		<label>Marks :</label>
+		<input type="text" name ="txtMarks">
+		<input type="submit" value="Add">
+	</form>
+	
+	<hr>
+	
+	<h3>Display All Data</h3>
+	<form action="./DisplayStudent" method="get">
+		<input type="submit" value="Display data">
+	</form>
+	
+	<hr>
+	
+	<h3>Update Data</h3>
+	<form action="./UpdateStudent" method="post">
+		<label>Enter ID:</label>
+		<input type = "text" name = "rollno">
+	    <label>Enter Student Marks:</label>
+		<input type = "text" name = "marks">
+		<input type = "submit" value = "Update Data">
+	</form>
+	
+	<hr>
+	
+	<h3>Delete Data</h3>
+	<form action = "./DeleteStudent" method = "post">
+		<label>Enter ID:</label>
+		<input type = "text" name = "rollno">
+		<input type = "submit" value = "Delete Data">
+	</form>
+	
+	<hr>
+	
+	<h3>Search By ID</h3>
+<form action="./SearchByID" method="post">
+	<label>Enter Student ID:</label>
+	<input type="text" name="txtID">
+	<input type="submit" value="Search By ID">
+</form>
+	
+	<hr>
+	
+	<h3>Pagination</h3>
+	<a href = "./PageServlet?txtPage=1">Page 1</a>
+	<br>
+	<a href = "./PageServlet?txtPage=2">Page 2</a>
+	
+	<hr>
+	
+	<h3>Sort By Marks</h3>
+	<form action = "./SortByMarks" method = "post">
+	<input type = "submit" value = "Sort by Descending">
+	</form>
+	
+	<hr>
+	
+	<h3>Sort By Marks</h3>
+	<form action = "./SortByMarksAce" method = "post">
+	<input type = "submit" value = "Sort by Ascending">
+	</form>
+	
+	<hr>
+	
+	<h3>Search By Name </h3>
+	<form action = "./SearchByName" method = "post">
+	<label>Enter Name:</label>
+	<input type = "text" name = "txtName">
+	<input type = "submit" value = "Search By Name">
+	</form>
+</body>
+</html>
